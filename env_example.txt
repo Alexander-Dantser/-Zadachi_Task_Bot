@@ -1,0 +1,9 @@
+# Telegram Bot Configuration
+# Получите токен у @BotFather в Telegram
+BOT_TOKEN=YOUR_BOT_TOKEN_HERE
+
+# Database Configuration
+DATABASE_PATH=tasks.db
+
+# CSV Export Configuration
+CSV_FILENAME=tasks.csv
