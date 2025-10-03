@@ -126,10 +126,10 @@ async def process_task_text(message: types.Message, state: FSMContext):
 async def cmd_list(message: types.Message):
     """
     Обработчик команды /list.
-    Показывает активные задачи (исключая "Черновик", "Выполнено" и "Отменено").
+    Показывает активные задачи (исключая только "Выполнено" и "Отменено").
     """
-    # Исключаем выполненные, отмененные и черновики
-    exclude_statuses = ["Черновик", "Выполнено", "Отменено"]
+    # Исключаем только выполненные и отмененные задачи
+    exclude_statuses = ["Выполнено", "Отменено"]
     tasks = await get_tasks_with_status_filter(exclude_statuses)
     
     if not tasks:
